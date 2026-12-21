@@ -8,14 +8,9 @@
 
 int ribi::PerfectElasticCollisionMenuDialog::ExecuteSpecific(const std::vector<std::string>& argv) noexcept
 {
-  const int argc = static_cast<int>(argv.size());
-  if (argc == 1)
-  {
-    std::cout << this->GetHelp() << '\n';
-    return 0;
-  }
-  assert(!"TODO");
-  return 1;
+  //This tool has no command-line options of its own
+  std::cout << this->GetHelp() << '\n';
+  return argv.size() == 1 ? 0 : 1;
 }
 
 ribi::About ribi::PerfectElasticCollisionMenuDialog::GetAbout() const noexcept
